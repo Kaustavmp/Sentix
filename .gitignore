@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.DS_Store
+server.out.log
+server.err.log
+
+# Project specific ignores
+Dataset/
+Model/
+Translator Model/
+Facial Emotion Detector/
+allfiles.txt
+assets/
